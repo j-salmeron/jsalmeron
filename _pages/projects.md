@@ -52,7 +52,7 @@ The simulation is shown below alongside the corresponding experimental video. No
   </div>
 </div>
 
-(courtesy of Dr. Antonio Tavera)(courtesy of Antonio Tavera)
+(courtesy of Dr. Antonio Tavera)
 
 ### 3. Machine learning and optimization for complex-fluid modeling
 
