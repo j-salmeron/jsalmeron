@@ -37,7 +37,22 @@ This project extends my work on the thermodynamic modeling of lyotropic liquid c
 
 The simulation is shown below alongside the corresponding experimental video. Note that the simulated concentration range is consistent with the experimental setup (shown on the right).
 
-**[Simulation video](YOUR_SIMULATION_VIDEO_URL)** · **[Experimental video](YOUR_EXPERIMENTAL_VIDEO_URL)** (courtesy of Antonio Tavera)
+<div style="display: flex; flex-wrap: wrap; gap: 2%;">
+  <div style="width: 49%;">
+    <p><strong>Simulation video</strong></p>
+    <video controls width="100%">
+      <source src="{{ '/assets/video/Media2.mp4' | relative_url }}" type="video/mp4">
+    </video>
+  </div>
+  <div style="width: 49%;">
+    <p><strong>Experimental video</strong></p>
+    <video controls width="100%">
+      <source src="{{ '/assets/video/Media1com.mp4' | relative_url }}" type="video/mp4">
+    </video>
+  </div>
+</div>
+
+(courtesy of Dr. Antonio Tavera)(courtesy of Antonio Tavera)
 
 ### 3. Machine learning and optimization for complex-fluid modeling
 
