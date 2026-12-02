@@ -2,25 +2,23 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
 
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  address: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-news: true  # includes a list of news items
-latest_posts: true  # includes a list of the newest posts
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true  # includes social icons at the bottom of the page
+news: true
+latest_posts: false
+selected_papers: true
+social: true
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a Research Scholar at the [NYU Tandon School of Engineering](https://engineering.nyu.edu/), where I work with [Juan J. de Pablo](https://engineering.nyu.edu/faculty/juan-de-pablo). My research lies at the intersection of applied mathematics, computational science, and soft matter physics. I am interested in understanding how complex behavior emerges from the interactions of many components, particularly in active matter, liquid crystals, complex fluids, and biological systems. I develop mathematical models and computational methods to study these systems, drawing on continuum mechanics, nonequilibrium thermodynamics, and nonlinear partial differential equations. Here is my [CV](CV_LINK).
 
-Put your address / P.O. box / other info right below your picture. You can also disable any these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+I completed my PhD in Molecular Engineering in 2024 at the [University of Chicago](https://www.uchicago.edu/), where I was advised by [Juan J. de Pablo](https://pme.uchicago.edu/faculty/juan-de-pablo). My doctoral research focused on the dynamics of active and multicomponent liquid crystals, bringing together theoretical modeling, thermodynamics, and computational simulations. My dissertation, *On the Dynamics of Active and Multi-component Liquid Crystals*, is available [here](https://doi.org/10.6082/uchicago.13995).
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](http://fortawesome.github.io/Font-Awesome/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Before Chicago, I received an MSc in Chemical Biology from the [University of Geneva](https://www.unige.ch/) in 2018, where I worked with Karsten Kruse, in collaboration with EPFL. My master's research explored the poroelastic dynamics of actomyosin networks and led to a publication in *Nature Communications*. I received my bachelor's degree in Chemical Engineering with highest honors from the [National Autonomous University of Mexico (UNAM)](https://www.unam.mx/) in 2016.
+
+I enjoy working across disciplinary boundaries and finding mathematical connections between seemingly different systems. Beyond research, I care deeply about teaching and making science accessible. I have developed and taught courses in mathematical methods, soft matter, and interdisciplinary STEM, and have worked on educational initiatives connecting students across Mexico and the United States.
+
+Outside the lab, I enjoy dancing, traveling, reading, and exploring the places I live in. I grew up in Cancún, Mexico, and have since had the opportunity to study and work in Mexico, Switzerland, and the United States.
+
+You can reach me by email at [YOUR_EMAIL]. You can also find my work on [Google Scholar](GOOGLE_SCHOLAR_LINK), [ORCID](https://orcid.org/0009-0003-8658-6224), and [GitHub](GITHUB_LINK).
+
+If you are interested in my research, teaching, or potential collaborations, feel free to get in touch.
