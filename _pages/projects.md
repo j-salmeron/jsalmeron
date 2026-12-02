@@ -62,17 +62,29 @@ We investigated whether machine-learning methods could help solve complex-fluid 
 
 **Optimization**
 
-We developed an optimization approach to estimate the interfacial parameter, which is often determined experimentally, directly from simulation data generated with my own LiquidCrystals.jl code, which solves the Cahn–Hilliard equation. The video below shows the simulation used in this process, while the plot illustrates the parameter estimation and the associated error as the optimization algorithm progresses.
+We developed an optimization approach to estimate the interfacial parameter, which is often determined experimentally, directly from simulation data generated with my own LiquidCrystals.jl code, which solves the Cahn–Hilliard equation. The video below shows the simulation used in this process, while the plot illustrates the parameter estimation (0.5% error compared to the original parameter).
 
-[Optimization simulation video](URL_DEL_VIDEO)
-
-[Parameter estimation plot](URL_DE_LA_IMAGEN)
+<div style="display: flex; flex-wrap: wrap; gap: 2%;">
+  <div style="width: 49%;">
+    <p><strong>Optimization simulation video</strong></p>
+    <video controls width="100%">
+      <source src="{{ '/assets/video/CH.mp4' | relative_url }}" type="video/mp4">
+    </video>
+  </div>
+  <div style="width: 49%;">
+    <p><strong>Parameter estimation plot</strong></p>
+    <img src="{{ '/assets/img/CHopt.png' | relative_url }}" alt="Parameter estimation plot" style="width: 100%;">
+  </div>
+</div>
 
 **Machine learning**
 
-We used a DeepONet neural network trained on simulation data generated with my [LiquidCrystals.jl](https://github.com/depablogroup/LiquidCrystals.jl) code to reproduce the dynamical behavior of the system. The comparison below shows the original simulation on the left and the neural network prediction on the right.
+We used a DeepONet neural network trained on simulation data generated with my [LiquidCrystals.jl](https://github.com/depablogroup/LiquidCrystals.jl) code to reproduce the dynamical behavior of the system. The comparison below shows the original simulation on the right and the neural network prediction on the left.
 
-[Original simulation and DeepONet prediction comparison](URL_DE_LA_IMAGEN)
+<div style="width: 100%;">
+  <p><strong>Original simulation and DeepONet prediction comparison</strong></p>
+  <img src="{{ '/assets/img/ML.png' | relative_url }}" alt="Original simulation and DeepONet prediction comparison" style="width: 100%;">
+</div>
 
 **Code:** GitHub repository forthcoming.
 
