@@ -10,7 +10,7 @@ social: true
 ---
 I am a Research Scholar at the [NYU Tandon School of Engineering](https://engineering.nyu.edu/), where I work with [Juan J. de Pablo](https://engineering.nyu.edu/faculty/juan-de-pablo). My research combines applied mathematics, computational science, and soft matter physics, with a particular interest in using differential equations to model complex systems. I work on active matter, liquid crystals, complex fluids, and biological systems, exploring how different physical mechanisms shape their behavior.
 
-<img src="{{ '/assets/video/foto.png' | relative_url }}"
+<img src="{{ '/assets/video/fotodemi.png' | relative_url }}"
      alt="Jonathan Salmerón-Hernández"
      width="220"
      style="border-radius: 50%; display: block; margin: 0 auto 20px;">
