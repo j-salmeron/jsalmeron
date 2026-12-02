@@ -95,10 +95,14 @@ See video of the simulation below:
 
 **Cylindrical geometry video**
 
-<video controls width="720">
-  <source src="{{ '/assets/video/4.mp4' | relative_url }}" type="video/mp4">
-  Your browser does not support HTML video.
-</video>
+<div style="display: flex; flex-wrap: wrap; gap: 2%;">
+  <div style="width: 100%;">
+    <p><strong>Cylindrical geometry video</strong></p>
+    <video controls width="100%">
+      <source src="{{ '/assets/video/4.mp4' | relative_url }}" type="video/mp4">
+    </video>
+  </div>
+</div>
 
 *Manuscript in preparation.*
 
