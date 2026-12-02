@@ -3,9 +3,9 @@ layout: about
 title: about
 permalink: /
 
-news: true
+news: false
 latest_posts: false
-selected_papers: true
+selected_papers: false
 social: true
 ---
 I am a Research Scholar at the [NYU Tandon School of Engineering](https://engineering.nyu.edu/), where I work with [Juan J. de Pablo](https://engineering.nyu.edu/faculty/juan-de-pablo). My research combines applied mathematics, computational science, and soft matter physics, with a particular interest in using differential equations to model complex systems. I work on active matter, liquid crystals, complex fluids, and biological systems, exploring how different physical mechanisms shape their behavior.
