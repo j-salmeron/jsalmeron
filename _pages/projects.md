@@ -93,7 +93,6 @@ This project investigates the evolution of liquid-crystal orientational order on
 
 See videos of the simulations below:
 
-[ Spherical geometry video ](URL_DEL_VIDEO)
 
 [ Cylindrical geometry video ](URL_DEL_VIDEO)
 
