@@ -91,10 +91,14 @@ We used a DeepONet neural network trained on simulation data generated with my [
 
 This project investigates the evolution of liquid-crystal orientational order on curved, non-Cartesian geometries. Using differential geometry, I derived the Laplace–Beltrami operator for a second-order tensor and implemented a numerical solution for the evolution of the Q-tensor, which describes liquid-crystal ordering, on spherical and cylindrical surfaces.
 
-See videos of the simulations below:
+See video of the simulation below:
 
+**Cylindrical geometry video**
 
-[ Cylindrical geometry video ](URL_DEL_VIDEO)
+<video controls width="720">
+  <source src="{{ '/assets/video/4.mp4' | relative_url }}" type="video/mp4">
+  Your browser does not support HTML video.
+</video>
 
 *Manuscript in preparation.*
 
