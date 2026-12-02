@@ -6,7 +6,7 @@ nav: true
 nav_order: 3
 ---
 
-# Research
+
 My research lies at the intersection of applied mathematics, computational science, and soft matter physics. I am particularly interested in using differential equations and computational modeling to understand how physical mechanisms give rise to complex collective behavior, especially in biological systems, active matter, liquid crystals, and complex fluids. More broadly, my work combines thermodynamics, continuum mechanics, numerical analysis, and scientific computing to develop models that are both physically consistent and computationally tractable.
 
 Across my research projects, a recurring question is how local interactions, material properties, and physical constraints shape the behavior of complex systems. Liquid crystals provide a particularly rich setting for exploring this question: they are states of matter with properties intermediate between those of solids and liquids, and their organization is also relevant to biological systems. For example, liquid crystalline structures have been observed in liver lobules ([Morales-Navarrete et al., 2019](https://doi.org/10.7554/eLife.44860)).
