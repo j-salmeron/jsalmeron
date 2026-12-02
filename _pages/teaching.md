@@ -8,8 +8,6 @@ nav_order: 5
 ---
 
 
-# Publications
-
 ### (A) Peer-reviewed publications in the primary literature, exclusive of abstracts
 
 **1.** Y. Ideses, V. Erukhimovitch, R. Brand, D. Jourdain, J. Salmeron Hernandez, U. R. Gabinet, S. A. Safran, K. Kruse, and A. Bernheim-Groswasser. Spontaneous buckling of contractile poroelastic actomyosin sheets. *Nature Communications* **9**, 2461 (2018). [https://doi.org/10.1038/s41467-018-04829-x](https://doi.org/10.1038/s41467-018-04829-x).
