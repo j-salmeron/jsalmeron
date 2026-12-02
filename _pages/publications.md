@@ -39,7 +39,7 @@ Jonathan Salmerón-Hernández. *On the Dynamics of Active and Multi-component Li
 
 [Official dissertation record and DOI](https://doi.org/10.6082/uchicago.13995).
 
-[Download the updated thesis manuscript (PDF)]({{ '/assets/pdf/SalmeronHernandez_PhD_Thesis_Updated.pdf' | relative_url }}).
+[Download the updated thesis manuscript (PDF)]({{ '/assets/pdf/PhD_Thesis_Salmerón_Hernández.Final.pdf' | relative_url }}).
 
 ### (D) Scientific Software & Open-Source Contributions
 
