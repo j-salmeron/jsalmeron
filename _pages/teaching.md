@@ -14,7 +14,7 @@ nav_order: 5
 
 *Contribution:* Developed and solved the hydrodynamic theory modeling the actomyosin network (a contractile gel of motor proteins and filaments underlying cell motility) as a poroelastic material. The results reproduce the observed behavior: contraction starts at the edges, fluid flows, and the sheet folds.
 
-**2.** Jonathan Salmerón-Hernández*, Pablo Zubieta-Rico, and Juan J. de Pablo*. Out-of-equilibrium modeling of lyotropic liquid crystals: from binary simulations to multi-component theory. *Physical Review Research* (2026). [https://doi.org/10.1103/9sq5-sqlg](https://doi.org/10.1103/9sq5-sqlg). [arXiv:2512.02158](https://doi.org/10.48550/arXiv.2512.02158) (52 pages).
+**2.** Jonathan Salmerón-Hernández\*, Pablo Zubieta-Rico, and Juan J. de Pablo\*. Out-of-equilibrium modeling of lyotropic liquid crystals: from binary simulations to multi-component theory. *Physical Review Research* (2026). [https://doi.org/10.1103/9sq5-sqlg](https://doi.org/10.1103/9sq5-sqlg). [arXiv:2512.02158](https://doi.org/10.48550/arXiv.2512.02158) (52 pages).
 
 *Contribution:* Derived the theory, built the solver, and performed the simulations. We present a thermodynamically consistent model of lyotropic (concentration-dependent) liquid crystals, coupling composition, momentum, orientational order, and energy. Results match experiments on defect cores in chromonic liquid crystals (water-soluble type) and on droplet shape transitions under shear and parabolic flow.
 
@@ -28,7 +28,7 @@ nav_order: 5
 
 *Contribution:* Used a differential-geometry approach to derive the Laplace–Beltrami operator for a second-order tensor and solve numerically the evolution of the Q-tensor, which describes liquid crystal ordering, on non-Cartesian geometries (spherical and cylindrical surfaces).
 
-**3.** JM Chávez-Cajo, EA Paz-González*, and J. Salmerón-Hernández*. Understanding entry and retention of STEM students at UNAM and UChicago: a binational survey analysis from an identity perspective. (In preparation).
+**3.** JM Chávez-Cajo, EA Paz-González*, and J. Salmerón-Hernández\*. Understanding entry and retention of STEM students at UNAM and UChicago: a binational survey analysis from an identity perspective. (In preparation).
 
 
 *Indicates contact author.
