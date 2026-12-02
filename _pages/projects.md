@@ -73,7 +73,7 @@ We developed an optimization approach to estimate the interfacial parameter, whi
   </div>
   <div style="width: 49%;">
     <p><strong>Parameter estimation plot</strong></p>
-    <img src="{{ '/assets/img/CHopt.png' | relative_url }}" alt="Parameter estimation plot" style="width: 100%;">
+    <img src="{{ '/assets/video/CHopt.png' | relative_url }}" alt="Parameter estimation plot" style="width: 100%;">
   </div>
 </div>
 
@@ -83,7 +83,7 @@ We used a DeepONet neural network trained on simulation data generated with my [
 
 <div style="width: 100%;">
   <p><strong>Original simulation and DeepONet prediction comparison</strong></p>
-  <img src="{{ '/assets/img/ML.png' | relative_url }}" alt="Original simulation and DeepONet prediction comparison" style="width: 100%;">
+  <img src="{{ '/assets/video/ML.png' | relative_url }}" alt="Original simulation and DeepONet prediction comparison" style="width: 100%;">
 </div>
 
 **Code:** GitHub repository forthcoming.
