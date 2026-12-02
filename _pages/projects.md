@@ -78,7 +78,7 @@ We developed an optimization approach to estimate the interfacial parameter, whi
 
 **Machine learning**
 
-We used a DeepONet neural network trained on simulation data generated with my [LiquidCrystals.jl](https://github.com/depablogroup/LiquidCrystals.jl) code to reproduce the dynamical behavior of the system. The comparison below shows the original simulation on the right and the neural network prediction on the left.
+We used a DeepONet neural network trained on simulation data generated with my [LiquidCrystals.jl](https://github.com/depablogroup/LiquidCrystals.jl) code to reproduce the dynamical behavior of the system. The comparison below shows the original simulation on the left and the neural network prediction on the right.
 
 <div style="width: 100%;">
   <p><strong>Original simulation and DeepONet prediction comparison</strong></p>
