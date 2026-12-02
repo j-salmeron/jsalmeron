@@ -32,7 +32,6 @@ nav_order: 5
 
 **3.** JM Chávez-Cajo, EA Paz-González*, and J. Salmerón-Hernández*. Understanding entry and retention of STEM students at UNAM and UChicago: a binational survey analysis from an identity perspective. (In preparation).
 
-*Contribution:* See Grants section below.
 
 *Indicates contact author.
 
@@ -46,5 +45,5 @@ GNU GPL v3. Copyright © 2025 Jonathan Salmerón-Hernández and Pablo Zubieta-Ri
 
 **On the Dynamics of Active and Multi-component Liquid Crystals.** Jonathan Salmerón-Hernández. Ph.D. Dissertation, University of Chicago (2024). [https://doi.org/10.6082/uchicago.13995](https://doi.org/10.6082/uchicago.13995).
 
-An updated version of the manuscript is available [here](UPDATED_THESIS_LINK).
+An updated version of the dissertation is available [here (PDF)](https://github.com/j-salmeron/jsalmeron/blob/master/assets/pdf/PhD_Thesis_Salmer%C3%B3n_Hern%C3%A1ndez.Final.pdf).
 
